@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Condiment&family=Delius&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Hind+Siliguri:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Yezidi:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tektur:wght@400..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="container" id="home">
+    <header class="d-flex flex-wrap justify-content-between align-items-center py-2 mb-3" style="font-size: 0.95rem;">
+      <div class="d-flex align-items-center">
+        <img src="images/Mark John Logo.png" alt="Mark John Ariban Logo" width="50" height="50" class="me-2">
+      </div>
+      <ul class="nav nav-pills">
+        <li class="nav-item"><a href="#home" class="nav-link active" aria-current="page"
+            style="padding: 0.3rem 0.7rem;">Home</a></li>
+        <li class="nav-item"><a href="#projects" class="nav-link" style="padding: 0.3rem 0.7rem;">Projects</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link" style="padding: 0.3rem 0.7rem;">About Me</a></li>
+        <li class="nav-item"><a href="#more" class="nav-link" style="padding: 0.3rem 0.7rem;">More Coming Soon..</a>
+        </li>
+        <li class="nav-item"><a href="#socials" class="nav-link" style="padding: 0.3rem 0.7rem;">Socials</a></li>
+      </ul>
+    </header>
+
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+      <div class="col-10 col-sm-8 col-lg-6">
+        <img src="./images/Dev Code.jpg" class="d-block mx-lg-auto img-fluid" alt="Developer coding illustration"
+          width="700" height="500" loading="lazy">
+      </div>
+      <div class="col-lg-6">
+        <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Welcome to My Page</h1>
+        <h2>I'm an Aspiring Web Developer | Tech Enthusiast | Gamer
+        </h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-4 mb-5" id="projects">
+    <h2 class="display-4 fw-bold lh-1 text-body-emphasis">Projects</h2>
+    <div id="carouselExampleFade" class="carousel slide carousel-fade">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./projects/Tindog Project.jpg" class="d-block w-100" alt="Screenshot of Tindog Project website"
+            height="500px">
+        </div>
+        <div class="carousel-item">
+          <img src="./projects/Mondrian Project.jpg" class="d-block w-100" alt="Screenshot of Mondrian Project website"
+            height="500px">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container my-5">
+    <div class="row featurette">
+      <div class="col-md-7">
+        <h2 class="featurette-heading fw-normal lh-1">Tindog Project <span class="text-body-secondary"></span></h2>
+        <p class="lead">This is my recent
+          work with a focus on responsive design. It showcases a modern and sleek layout that adapts seamlessly to
+          various screen sizes, ensuring an optimal user experience across devices.</p>
+      </div>
+      <div class="col-md-5">
+        <img src="./projects/Tindog Project.jpg" class="featurette-image img-fluid mx-auto"
+          alt="Tindog Project responsive design preview" height="500px">
+      </div>
+    </div>
+  </div>
+
+  <div class="container my-5 mt-5">
+    <div class="row featurette">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading fw-normal lh-1">Mondrian Project <span class="text-body-secondary"></span></h2>
+        <p class="lead">This project is inspired by the Mondrian art style, featuring bold colors and geometric shapes.
+          It aims to create a visually striking layout that captures the essence of modern art.</p>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img src="./projects/Mondrian Project.jpg" class="featurette-image img-fluid mx-auto"
+          alt="Mondrian Project art style preview" height="500px">
+      </div>
+    </div>
+  </div>
+
+  <div class="container my-5 mt-5" id="about">
+    <div class="row p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg">
+      <div class="col-lg-7 p-3 p-lg-5 pt-lg-3">
+        <h1 class="display-4 fw-bold lh-1 text-body-emphasis">About Me</h1>
+        <hr>
+        <h3 class="lead">“🚀 Lifelong learner. 💻 Aspiring web developer. 🎨 Digital storyteller. On a mission to turn
+          curiosity into creation.
+          Beyond my projects, I’m immersed in web development studies—blending technology and design to craft meaningful
+          digital
+          experiences. I believe growth happens where learning, passion, and creativity meet, and I’m excited to bring
+          that energy
+          into every project I build.”
+        </h3>
+      </div>
+    </div>
+  </div>
+
+  <div class="container my-5" id="socials">
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+      <div class="col-md-4 d-flex align-items-center"> <a href="/"
+          class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap"> <svg
+            class="bi" width="30" height="24" aria-hidden="true">
+            <use xlink:href="#bootstrap"></use>
+          </svg> </a> <span class="mb-3 mb-md-0 text-body-secondary">© Mark John Ariban</span> </div>
+      <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+        <li class="ms-3"><a class="text-body-secondary" href="https://www.instagram.com/" aria-label="Instagram"><svg
+              xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram"
+              viewBox="0 0 16 16">
+              <path
+                d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334" />
+            </svg></a></li>
+        <li class="ms-3"><a class="text-body-secondary" href="https://www.facebook.com/" aria-label="Facebook"><svg
+              xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook"
+              viewBox="0 0 16 16">
+              <path
+                d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
+            </svg></a></li>
+        <li class="ms-3"><a class="text-body-secondary" href="https://x.com/" aria-label="X"><svg
+              xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter-x"
+              viewBox="0 0 16 16">
+              <path
+                d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+            </svg></a></li>
+        <li class="ms-3"><a class="text-body-secondary" href="https://github.com/" aria-label="Github"><svg
+              xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github"
+              viewBox="0 0 16 16">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+            </svg></a></li>
+      </ul>
+    </footer>
+
+    <div>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          // Get all navigation links
+          const navLinks = document.querySelectorAll('.nav-link');
+          const sections = document.querySelectorAll('[id]');
+
+          // Smooth scrolling function
+          function smoothScroll(target) {
+            const element = document.querySelector(target);
+            if (element) {
+              const headerHeight = document.querySelector('header').offsetHeight;
+              const elementPosition = element.offsetTop - headerHeight - 20; // 20px extra padding
+
+              window.scrollTo({
+                top: elementPosition,
+                behavior: 'smooth'
+              });
+            }
+          }
+
+          // Add click event listeners to navigation links
+          navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+              e.preventDefault();
+
+              // Remove active class from all links
+              navLinks.forEach(navLink => {
+                navLink.classList.remove('active');
+              });
+
+              // Add active class to clicked link
+              this.classList.add('active');
+
+              // Get the target section
+              const targetId = this.getAttribute('href');
+
+              // Handle special cases
+              if (targetId === '#more') {
+                // Show coming soon modal for "More Coming..."
+                showComingSoonMessage();
+                return;
+              }
+
+              // Smooth scroll to target
+              smoothScroll(targetId);
+
+              // Update URL without jumping
+              history.pushState(null, null, targetId);
+            });
+          });
+
+          // Function to show coming soon message
+          function showComingSoonMessage() {
+            // Create modal for coming soon
+            const modal = document.createElement('div');
+            modal.className = 'coming-soon-modal';
+            modal.innerHTML = `
+          <div class="modal-content">
+            <h3>🚀 More Features Coming Soon!</h3>
+            <p>I'm working on exciting new content and features. Stay tuned!</p>
+            <button onclick="this.parentElement.parentElement.remove()" class="close-btn">Close</button>
+          </div>
+        `;
+
+            // Add modal styles
+            modal.style.cssText = `
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(0, 0, 0, 0.8);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 9999;
+          animation: fadeIn 0.3s ease;
+        `;
+
+            const modalContent = modal.querySelector('.modal-content');
+            modalContent.style.cssText = `
+          background: linear-gradient(135deg, #1a1a2e, #16213e);
+          padding: 2rem;
+          border-radius: 10px;
+          text-align: center;
+          color: #00ffff;
+          border: 2px solid #00ffff;
+          box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+          max-width: 400px;
+          width: 90%;
+        `;
+
+            const closeBtn = modal.querySelector('.close-btn');
+            closeBtn.style.cssText = `
+          background: #ff0080;
+          color: white;
+          border: none;
+          padding: 0.5rem 1rem;
+          border-radius: 5px;
+          cursor: pointer;
+          margin-top: 1rem;
+          transition: all 0.3s ease;
+        `;
+
+            document.body.appendChild(modal);
+
+            // Auto close after 5 seconds
+            setTimeout(() => {
+              if (modal.parentElement) {
+                modal.remove();
+              }
+            }, 5000);
+          }
+
+          // Highlight active section on scroll
+          function highlightActiveSection() {
+            const scrollPosition = window.scrollY + 100; // Offset for header
+
+            sections.forEach(section => {
+              const sectionTop = section.offsetTop;
+              const sectionHeight = section.offsetHeight;
+              const sectionId = section.getAttribute('id');
+
+              if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                // Remove active class from all nav links
+                navLinks.forEach(link => {
+                  link.classList.remove('active');
+                });
+
+                // Add active class to corresponding nav link
+                const activeLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
+                if (activeLink) {
+                  activeLink.classList.add('active');
+                }
+              }
+            });
+          }
+
+          // Listen for scroll events
+          window.addEventListener('scroll', highlightActiveSection);
+
+          // Handle browser back/forward buttons
+          window.addEventListener('popstate', function () {
+            const hash = window.location.hash;
+            if (hash) {
+              smoothScroll(hash);
+
+              // Update active nav link
+              navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === hash) {
+                  link.classList.add('active');
+                }
+              });
+            }
+          });
+
+          // Handle initial page load with hash
+          if (window.location.hash) {
+            setTimeout(() => {
+              smoothScroll(window.location.hash);
+            }, 100);
+          }
+
+          // Add neon glow effect on nav hover (enhanced interaction)
+          navLinks.forEach(link => {
+            link.addEventListener('mouseenter', function () {
+              this.style.transition = 'all 0.3s ease';
+              this.style.textShadow = '0 0 10px currentColor, 0 0 20px currentColor';
+            });
+
+            link.addEventListener('mouseleave', function () {
+              if (!this.classList.contains('active')) {
+                this.style.textShadow = '0 0 5px currentColor';
+              }
+            });
+          });
+
+          // Add scroll-to-top functionality (bonus feature)
+          let scrollToTopBtn = document.createElement('button');
+          scrollToTopBtn.innerHTML = '↑';
+          scrollToTopBtn.className = 'scroll-to-top';
+          scrollToTopBtn.style.cssText = `
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: linear-gradient(45deg, #00ffff, #ff0080);
+        border: none;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        opacity: 0;
+        transition: all 0.3s ease;
+        z-index: 1000;
+        box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+      `;
+
+          document.body.appendChild(scrollToTopBtn);
+
+          // Show/hide scroll to top button
+          window.addEventListener('scroll', function () {
+            if (window.scrollY > 300) {
+              scrollToTopBtn.style.opacity = '1';
+              scrollToTopBtn.style.transform = 'scale(1)';
+            } else {
+              scrollToTopBtn.style.opacity = '0';
+              scrollToTopBtn.style.transform = 'scale(0.8)';
+            }
+          });
+
+          // Scroll to top functionality
+          scrollToTopBtn.addEventListener('click', function () {
+            window.scrollTo({
+              top: 0,
+              behavior: 'smooth'
+            });
+
+            // Reset active nav link to home
+            navLinks.forEach(link => {
+              link.classList.remove('active');
+              if (link.getAttribute('href') === '#home') {
+                link.classList.add('active');
+              }
+            });
+          });
+
+          // Add hover effect to scroll-to-top button
+          scrollToTopBtn.addEventListener('mouseenter', function () {
+            this.style.boxShadow = '0 0 25px rgba(0, 255, 255, 0.8)';
+            this.style.transform = 'scale(1.1)';
+          });
+
+          scrollToTopBtn.addEventListener('mouseleave', function () {
+            this.style.boxShadow = '0 0 15px rgba(0, 255, 255, 0.5)';
+            this.style.transform = 'scale(1)';
+          });
+
+          // Add CSS animations
+          const style = document.createElement('style');
+          style.textContent = `
+        @keyframes fadeIn {
+          from { opacity: 0; transform: scale(0.9); }
+          to { opacity: 1; transform: scale(1); }
+        }
+      `;
+          document.head.appendChild(style);
+
+          console.log('🚀 Navigation script loaded successfully!');
+          console.log('✨ Smooth scrolling enabled for all sections');
+        });
+
+        // Add keyboard navigation
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            // Close any open modals
+            const modals = document.querySelectorAll('.coming-soon-modal');
+            modals.forEach(modal => modal.remove());
+          }
+        });
+      </script>
+
+    </div>
+  </div>
+
+
+
+</body>
+
+</html>
